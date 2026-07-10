@@ -1,0 +1,162 @@
+This is the Distributive Property of multiplication over addition.
+
+
+	a(b+c)=ab+ac
+
+	(bc)a = ba + bc
+
+The Distributive property allows for Factoring and Expanding
+	
+	Factoring: using ab + ac to rewrtite the problem as a(b + c)
+	
+	Expanding: using a(b + c) to rewrite the problem as ab + ac
+
+This is the Commutative Property
+
+	a + b = b + a
+
+It's meaning is that the order of addition does not change the results
+
+Multiplication in Commutative too
+
+	ab = ba
+
+Associative Property
+
+The associative property says that when adding or multiplying three or more numbers, changing the grouping does not change the answer.
+
+	(a + b) + c = a (b + c)
+	
+	(ab)c = a(bc)
+	
+Multiplying by 0
+
+	0x = 0
+	
+Negation
+
+Negation of x is also called the opposite of x or the additive inverse of x
+
+	-x + x = 0
+	
+Negation of negation
+
+	-(-x) = x
+
+Subtraction a - b is sometimes called the Difference a - b
+
+In other words subtracting a number means adding its opposite
+
+	a - b = a + (-b)
+
+
+Other properties of Subtraction
+
+Subtracting from 0
+
+		0 - x = -x
+		
+Self Subtracting
+
+	x - x = 0
+	
+Subtracting Zero
+
+	x - 0 = x
+	
+Subtraction of Negtation
+
+	x - (-y) = x + y
+	
+Subtraction from Negation
+
+	-x - y = - (x + y)
+	
+Negation of Subtraction
+
+	-(x - y) = -x + y = y - x
+	
+	
+The Difference between negation and subtraction
+
+Negation takes one number and returns its opposite
+
+Subtraction takes two numbers and returns their difference
+
+Subtraction is neither Commutative or Associative
+
+Multiplication Distributes over Subtraction
+
+	a(b - c) ab - ac
+	
+	(b - c)a = ba - ca
+	
+Reciprocals
+
+0 is referred to as the identity for addition and 1 is the identity for Mulitplication
+
+	0 + x = x	1 * x = x
+	
+For any number x, the reciprocal of x written as 1/x is the number such that
+
+	1/x * x = 1
+	
+This number is also called the multiplicative inverse of x
+
+The reciprocal of 0 is undefined
+
+The Reciprocal of a product
+
+	1/x * 1/y = 1/xy
+
+This rule works for longer products as well
+
+The Reciprocal of Negation
+
+	1/-x = -1/x
+	
+Division, for the Quotient a/b
+
+	a/b = a * 1/b
+	
+Division by 0 is undefined
+
+if ab = c
+
+	a = c/b		b = c/a
+	
+Dividing into zero: if x is nonzero then
+	0/x = 0
+	
+Self Division
+
+	x/x = 1
+	
+Dividing by One
+	x/1 = x
+	
+Dividing into One: if x is nonzero
+
+	1 / x = 1/x
+	
+Dividing by Reciprocal
+
+	x / 1/y = xy
+
+Division into Negation
+	(-x) / y = -(x/y)
+
+Division by negation
+
+	x / (-y) = -(x/y)
+
+Negation Divided by Negation
+
+	-x / -y = x / y
+	
+Division is neither Commutatitve nor Associative
+
+Canceling common Factors
+
+	(ab) / (ac) = b/c
+	
